@@ -1,0 +1,19 @@
+<button 
+[class] = 'varinet'
+[disabled] = 'disabled'
+[class.with-icon] = 'withIcon'
+(click)="onBtnClick()">
+@if(withIcon){
+    @if (label === 'Start') {
+        {{label}}
+        <img src="/pics/play-button-arrowhead.png" alt="resume-logo">
+    }
+    @else {
+        {{label}}
+        <img src="/pics/pause.png" alt="pause-logo">
+    }
+}
+@else if(!label){
+    <img src="/pics/reset-white.png" alt="reset-logo">
+}
+</button>

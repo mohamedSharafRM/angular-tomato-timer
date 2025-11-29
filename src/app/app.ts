@@ -1,9 +1,9 @@
 import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { TomatoTimer } from "./components/tomato-timer/tomato-timer";
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [TomatoTimer],
   templateUrl: './app.html',
   styleUrl: './app.scss'
 })

@@ -1,0 +1,23 @@
+<div class="pomodoro-timer-container">
+    <h1>Promodo Timer</h1>
+    <div class="left-contnet">
+        <img src="/pics/tomato.png" alt="tomato-image">
+    </div>
+    <div class="right-content">
+        <p>
+            {{
+              (elapsedTime / 60) | number:'2.0-0'
+            }}:
+            {{
+              (elapsedTime % 60) | number:'2.0-0'
+            }}
+          </p>
+          
+        <div class="controls">
+            <app-button [label]="isRunning ? 'Pause' : 'Start' "  [varinet]="'primary'" [withIcon]="true" (btnClick)="startStopTimer()" />
+            <app-button [varinet]="'danger'" [disabled]="elapsedTime === 25 * 60" (btnClick)="resetTimer()" />
+        </div>
+    </div>
+</div>
+
+<!--   -->

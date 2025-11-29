@@ -1,0 +1,52 @@
+button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px 24px;
+    border: none;
+    background: #ff6347;
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    min-width: 100px;
+}
+button img {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+}
+
+button.primary {
+    background: rgb(5, 124, 216);
+}
+
+button.primary:hover {
+    background: rgb(32, 108, 165)
+}
+
+button.danger {
+    background: #f74024;
+}
+
+button.danger:hover
+{
+    background: #e2523c;
+}
+
+
+button:disabled{
+    cursor: not-allowed;
+    background: #ccc;
+    opacity: 0.6;
+}
+
+button.with-icon {
+    img {
+        margin-left: 4px;
+    }
+}
+
